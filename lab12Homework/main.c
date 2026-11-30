@@ -54,14 +54,6 @@ Book InputBook(void) {
     return b;
 }
 
-void ReplaceSpaces(char str[]) {
-    for (int i = 0; str[i] != '\0'; i++) {
-        if (str[i] == ' ') {
-            str[i] = '_';
-        }
-    }
-}
-
 int writefile(char* fname, Book* books, int size) {
     FILE* out;
     if ((out = fopen(fname, "wt")) == NULL) {
